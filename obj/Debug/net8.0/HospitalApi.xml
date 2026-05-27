@@ -1,0 +1,71 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>HospitalApi</name>
+    </assembly>
+    <members>
+        <member name="M:HospitalApi.Controllers.AppointmentsController.Book(HospitalApi.DTOs.BookAppointmentRequest)">
+            <summary>Book a new appointment. Patients only.</summary>
+        </member>
+        <member name="M:HospitalApi.Controllers.AppointmentsController.GetAll(System.Nullable{HospitalApi.Enums.AppointmentStatus},System.Nullable{System.DateTime},System.Nullable{System.DateTime},System.Int32,System.Int32)">
+            <summary>
+            Get appointments. Patients see their own; Doctors see theirs; Admins see all.
+            Supports filtering by status and date range.
+            </summary>
+        </member>
+        <member name="M:HospitalApi.Controllers.AppointmentsController.GetById(System.Int32)">
+            <summary>Get a single appointment by ID.</summary>
+        </member>
+        <member name="M:HospitalApi.Controllers.AppointmentsController.UpdateStatus(System.Int32,HospitalApi.DTOs.UpdateAppointmentRequest)">
+            <summary>Update appointment status or add notes. Doctors confirm/complete; Patients cancel.</summary>
+        </member>
+        <member name="M:HospitalApi.Controllers.AppointmentsController.Cancel(System.Int32,System.String)">
+            <summary>Cancel an appointment. Patients can cancel pending; Admins can cancel any.</summary>
+        </member>
+        <member name="M:HospitalApi.Controllers.AuthController.Register(HospitalApi.DTOs.RegisterRequest)">
+            <summary>Register a new patient account.</summary>
+        </member>
+        <member name="M:HospitalApi.Controllers.AuthController.Login(HospitalApi.DTOs.LoginRequest)">
+            <summary>Login and receive a JWT access token.</summary>
+        </member>
+        <member name="M:HospitalApi.Controllers.DoctorsController.GetAll(System.String,System.Int32,System.Int32)">
+            <summary>List all available doctors. Optionally filter by specialization.</summary>
+        </member>
+        <member name="M:HospitalApi.Controllers.DoctorsController.GetById(System.Int32)">
+            <summary>Get a doctor's full profile including schedule.</summary>
+        </member>
+        <member name="M:HospitalApi.Controllers.DoctorsController.RegisterDoctor(HospitalApi.DTOs.RegisterDoctorRequest)">
+            <summary>Register a new doctor account. Admin only.</summary>
+        </member>
+        <member name="M:HospitalApi.Controllers.DoctorsController.UpdateProfile(System.Int32,HospitalApi.DTOs.DoctorProfileRequest)">
+            <summary>Update doctor profile. Doctor can update own profile; Admin can update any.</summary>
+        </member>
+        <member name="M:HospitalApi.Controllers.DoctorsController.AddSchedule(System.Int32,HospitalApi.DTOs.ScheduleRequest)">
+            <summary>Add a weekly schedule slot for a doctor.</summary>
+        </member>
+        <member name="M:HospitalApi.Controllers.DoctorsController.GetSchedules(System.Int32)">
+            <summary>Get all active schedule slots for a doctor.</summary>
+        </member>
+        <member name="M:HospitalApi.Controllers.DoctorsController.DeleteSchedule(System.Int32,System.Int32)">
+            <summary>Deactivate a schedule slot.</summary>
+        </member>
+        <member name="M:HospitalApi.Controllers.PatientsController.GetAll(System.Int32,System.Int32)">
+            <summary>Get all patients. Admin only.</summary>
+        </member>
+        <member name="M:HospitalApi.Controllers.PatientsController.GetMe">
+            <summary>Get own patient profile.</summary>
+        </member>
+        <member name="M:HospitalApi.Controllers.PatientsController.GetById(System.Int32)">
+            <summary>Get patient by ID. Admin only.</summary>
+        </member>
+        <member name="M:HospitalApi.Controllers.PatientsController.UpdateMe(HospitalApi.DTOs.PatientProfileRequest)">
+            <summary>Update own medical profile.</summary>
+        </member>
+        <member name="P:HospitalApi.Models.DoctorSchedule.DayOfWeek">
+            <summary>0 = Sunday … 6 = Saturday</summary>
+        </member>
+        <member name="P:HospitalApi.Models.DoctorSchedule.SlotDurationMinutes">
+            <summary>Slot duration in minutes (e.g. 30)</summary>
+        </member>
+    </members>
+</doc>
